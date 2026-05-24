@@ -1,0 +1,4 @@
+-- Seed data is handled by DataInitializer at application startup.
+-- Default accounts (BCrypt-encoded):
+--   admin@jwtauth.com / Admin@123  (ROLE_ADMIN)
+--   user@jwtauth.com  / User@123   (ROLE_USER)
